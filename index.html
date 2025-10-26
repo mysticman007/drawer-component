@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawer components</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <button class="open-drawer">Open Drawer</button>
+    </div>
+
+    <form
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <div class="top-drawer-container">
+        <div class="blue-container">
+          <div class="new-project-and-close-container">
+            <h1 id="drawer-title">New Project</h1>
+            <span class="material-symbols-outlined"> close </span>
+          </div>
+
+          <div class="get-started-container">
+            <p>
+              Get started by filling in the information below to create your new
+              project
+            </p>
+          </div>
+        </div>
+        <div class="input-groups-container">
+          <div class="input-group">
+            <label for="Project-Name">Project Name</label>
+            <input type="text" id="Project-Name" name="Project-Name" />
+          </div>
+          <div class="input-group">
+            <label for="Project-Description">Project Description</label>
+            <textarea
+              id="Project-Description"
+              name="Project-Description"
+              rows="4"
+              cols="50"
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="teams-and-privacy-container">
+          <div class="teams-container">
+            <div class="team-title"><p>Team Members</p></div>
+            <div class="avatar-container">
+              <div class="avatar"><img src="./images/alex.jpg"></div>
+              <div class="avatar"><img src="./images/dan.jpg"></div>
+              <div class="avatar"><img src="./images/jake.jpg"></div>
+              <div class="avatar"><img src="./images/suprun.jpg"></div>
+              <div class="avatar"><img src="./images/vicky.jpg"></div>
+              <div class="avatar-icon"><span class="material-symbols-outlined">
+add
+</span></div>
+            </div>
+          </div>
+          <div class="privacy-container">
+            <div class="privacy-title"><p>Privacy</p></div>
+
+            <div class="radio-input-group">
+              <div class="radio-input-head">
+                <input
+                  type="radio"
+                  id="public"
+                  name="privacy"
+                  value="public-access"
+                />
+
+                <label for="public">Public access</label>
+              </div>
+
+              <p>Everyone with the link will see this project</p>
+            </div>
+
+            <div class="radio-input-group">
+              <div class="radio-input-head">
+              <input
+                type="radio"
+                id="project-members"
+                name="privacy"
+                value="project-members"
+              />
+              <label for="project-members">Private to project members</label>
+            </div>
+            <p>Only members of this project would be able to access</p>
+          </div>
+
+          <div class="radio-input-group">
+            <div class="radio-input-head">
+              <input
+                type="radio"
+                id="private-to-you"
+                name="privacy"
+                value="private-to-you"
+              />
+              <label for="private-to-you">Private to you </label>
+            </div>
+            <p>You are the only one able to accesss this project</p>
+          </div>
+        </div>
+
+        <div class="share-container">
+          <div class="copy-link-container">
+            <span class="material-symbols-outlined icons"> link </span>
+            <p>Copy link</p>
+          </div>
+
+          <div class="copy-link-container link">
+            <span class="material-symbols-outlined icons"> help </span>
+            <p>Learn more about sharing</p>
+          </div>
+        </div>
+
+        <!-- <div class="top-drawer-container">
+        <div class="blue-container"></div>
+      </div> -->
+      </div>
+
+      <div class="bottom-dawer-container">
+        <div class="buttons-container">
+          <button class="cancel">cancel</button>
+          <button class="save">save</button>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
+
+<!-- <span class="material-symbols-outlined"> refresh </span>
+
+    <span class="material-symbols-outlined"> close </span>
+
+    <span class="material-symbols-outlined icons"> link </span>
+
+    <span class="material-symbols-outlined"> help </span>
+
+    <span class="material-symbols-outlined"> add_circle </span> -->
